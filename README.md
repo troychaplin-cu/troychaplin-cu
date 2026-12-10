@@ -1,25 +1,27 @@
-# 🐦‍⬛ Shadow Raven
+# 🐦‍⬛ The Raven
 
-### Code in the shadows. Impact in the light.
+### Driven by curiosity. Defined by ingenuity.
 
 Hey, I'm Troy.
 
 I work in Enterprise Solutions and Integrations at
 Carleton University, where I build digital platforms,
-engineer integrations, and explore new ways to
-solve complex problems.
+engineer integrations, and explore new ways to solve
+complex problems.
 
-My work lives at the intersection of enterprise
-technology, creative problem-solving, and innovation.
+Inspired by the raven's intelligence, curiosity, and
+adaptability, I believe the best solutions come from
+questioning convention, exploring possibilities, and
+never settling for the obvious.
 
 ### ⚡ What Drives Me
 
-- Building things that make a difference
-- Turning complex problems into elegant solutions
-- Challenging conventional approaches
-- Creating better digital experiences
-- Exploring what's possible next
+- 🧠 **Intelligence:** Turning complexity into elegant solutions.
+- 🔍 **Curiosity:** Asking questions and exploring what's possible.
+- 🧩 **Ingenuity:** Finding creative approaches to difficult problems.
+- 🔄 **Adaptability:** Embracing change and evolving with technology.
+- 🛠️ **Resilience:** Building solutions designed to last.
 
 ---
 
-> Architecting the unseen. Engineering what's next.
+**Stay curious. Challenge convention. Build what's next.**

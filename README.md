@@ -25,3 +25,5 @@ never settling for the obvious.
 ---
 
 ### Stay curious. Challenge convention. Build what's next.
+
+🐦‍⬛ The Raven develops in the open at [@troychaplin](https://github.com/troychaplin).

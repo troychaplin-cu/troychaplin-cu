@@ -1,5 +1,6 @@
 # 🐦‍⬛ The Raven
 
+## Observe. Adapt. Evolve.
 ### Driven by curiosity. Defined by ingenuity.
 
 Hey, I'm Troy.

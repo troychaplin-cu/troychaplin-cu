@@ -28,4 +28,4 @@ never settling for the obvious.
 
 ---
 
-🐦‍⬛ Even Ravens venture beyond campus. Find my other projects at [troychaplin](https://github.com/troychaplin).
+🐦‍⬛ Even Ravens venture beyond campus. Find my open source projects at [troychaplin](https://github.com/troychaplin).

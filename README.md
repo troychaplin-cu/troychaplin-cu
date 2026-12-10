@@ -24,4 +24,4 @@ never settling for the obvious.
 
 ---
 
-**Stay curious. Challenge convention. Build what's next.**
+### Stay curious. Challenge convention. Build what's next.
